@@ -1,0 +1,57 @@
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 16px;
+    background: var(--bg);
+    border-bottom: 1px solid var(--card-border);
+    color: var(--text-navbar);
+    z-index: 1000;
+    transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+.themeToggle {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: var(--card-bg);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.icon {
+    width: 24px;
+    height: 24px;
+    display: block;
+}
+
+.cart {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.cartCount {
+    font-weight: 600;
+    color: var(--text-navbar);
+}
+
+.themeToggle:focus-visible,
+.navbar :focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+}

@@ -1,0 +1,33 @@
+export const lightTheme = {
+    bg: "#ffffff",
+    text: "#111111",
+    cardBg: "#f9f9f9",
+    cardBorder: "#e0e0e0",
+    shadow: "rgba(0,0,0,0.1)",
+    primary: "#007bff",
+    primaryHover: "#0056b3",
+    radius: "8px",
+    tagNew: "#28a745",
+    tagPromo: "#dc3545",
+    textNavbar: "#111111",
+    textButton: "#ffffff",
+    textCardTitle: "#111111",
+    textCardPrice: "#111111",
+    textCardRating: "#ff9800",
+};
+
+export const darkTheme = {
+    ...lightTheme,
+    bg: "#0f1113",
+    text: "#f1f1f1",
+    cardBg: "#171717",
+    cardBorder: "#2b2b2b",
+    shadow: "rgba(0,0,0,0.6)",
+    primary: "#1e90ff",
+    primaryHover: "#1c7ed6",
+    tagPromo: "#ffc107",
+    textNavbar: "#ffffff",
+    textCardTitle: "#ffffff",
+    textCardPrice: "#ffffff",
+    textCardRating: "#ffb400",
+};
